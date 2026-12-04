@@ -22,6 +22,8 @@ Documentation for Official Laravel starter kits can be found on the [Laravel web
 
 Check out my other Laravel starter kits:
 
+- [Laravel Go + React (Mantine) Starter Kit](https://github.com/adrum/laravel-go-react-mantine-starter-kit): [Laravel for Go](https://laravel.com/go/docs) and Inertia with [Mantine](https://mantine.dev).
+- [Laravel Rust + React (Mantine) Starter Kit](https://github.com/adrum/laravel-rust-react-mantine-starter-kit): [Laravel for Rust](https://laravel.com/rust/docs) and Inertia with [Mantine](https://mantine.dev).
 - [Laravel Jetstream + React (TypeScript) Starter Kit](https://github.com/adrum/laravel-jetstream-react-typescript): Jetstream and Inertia with [HeadlessUI](https://headlessui.com), the closest match to what Jetstream generates.
 - [Laravel Jetstream + React (Mantine) Starter Kit](https://github.com/adrum/laravel-jetstream-react-mantine): Jetstream and Inertia with [Mantine](https://mantine.dev).
 - [Laravel Jetstream + React (shadcn/ui) Starter Kit](https://github.com/adrum/laravel-jetstream-react-shadcn): Jetstream and Inertia with [shadcn/ui](https://ui.shadcn.com).
