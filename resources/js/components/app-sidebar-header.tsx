@@ -12,6 +12,7 @@ export function AppSidebarHeader({ breadcrumbs = [], toggle }: Props) {
   return (
     <header className="flex h-full shrink-0 items-center gap-2 px-6 transition-[width,height] ease-linear group-has-data-[collapsible=icon]/sidebar-wrapper:h-12 md:px-4">
       <Button
+        aria-label="Toggle sidebar"
         variant="subtle"
         className="p-0"
         color="gray"

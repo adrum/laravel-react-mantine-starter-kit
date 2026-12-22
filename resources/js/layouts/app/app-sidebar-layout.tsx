@@ -1,6 +1,7 @@
+import { router } from '@inertiajs/react';
 import { AppShell } from '@mantine/core';
 import { useDisclosure } from '@mantine/hooks';
-import type { PropsWithChildren } from 'react';
+import { type PropsWithChildren, useEffect } from 'react';
 import { AppContent } from '@/components/app-content';
 import { AppSidebar } from '@/components/app-sidebar';
 import { AppSidebarHeader } from '@/components/app-sidebar-header';
@@ -13,7 +14,10 @@ export default function AppSidebarLayout({
   breadcrumbs = [],
 }: PropsWithChildren<{ breadcrumbs?: BreadcrumbItem[] }>) {
   const { state: desktopOpened, toggle: toggleDesktop } = useSideBar();
-  const [mobileOpened, { toggle: toggleMobile }] = useDisclosure();
+  const [mobileOpened, { toggle: toggleMobile, close: closeMobile }] =
+    useDisclosure();
+
+  useEffect(() => router.on('navigate', closeMobile), [closeMobile]);
 
   const isMobile = useIsMobile();
 
